@@ -24,14 +24,14 @@
 .project-card-header::after {
   content: "";
   position: absolute;
-  top: -1.7rem;
-  right: -1.7rem;
-  width: 5.2rem;
-  height: 5.2rem;
+  top: -0.6rem;
+  right: -0.6rem;
+  width: 2.8rem;
+  height: 2.8rem;
   z-index: 0;
   pointer-events: none;
-  -webkit-backdrop-filter: blur(6px);
-  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(4px);
+  backdrop-filter: blur(4px);
   -webkit-mask-image: radial-gradient(ellipse at center, black 35%, transparent 85%);
   mask-image: radial-gradient(ellipse at center, black 35%, transparent 85%);
 }
