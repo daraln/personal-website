@@ -32,8 +32,8 @@
   pointer-events: none;
   -webkit-backdrop-filter: blur(4px);
   backdrop-filter: blur(4px);
-  -webkit-mask-image: radial-gradient(ellipse at center, black 35%, transparent 85%);
-  mask-image: radial-gradient(ellipse at center, black 35%, transparent 85%);
+  -webkit-mask-image: radial-gradient(ellipse at center, black 15%, transparent 85%);
+  mask-image: radial-gradient(ellipse at center, black 15%, transparent 85%);
 }
 
 .project-card-header > * {
@@ -45,7 +45,7 @@
   margin: 0;
   max-width: calc(100% - 2.5rem);
   text-transform: uppercase;
-  font-size: .73rem;
+  font-size: .70rem;
   line-height: 1.6;
   letter-spacing: .075em;
 }
@@ -97,7 +97,7 @@
 }
 
 .project-card-highlights li::before {
-  content: "✓";
+  content: "•";
   color: var(--accent);
   font-size: .82rem;
   line-height: 1.7;
